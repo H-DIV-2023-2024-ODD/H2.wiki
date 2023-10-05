@@ -58,7 +58,7 @@ Design a semi automatic painting machine, which can paint all kinds of wall, who
 
 ## Establish Functions
 |Si.No.|Functions|
-|....|....|
+|----|----|
 |1|Mix the paint|
 |2|Should light up in dark areas or at night|
 |3|paint a definite area |
