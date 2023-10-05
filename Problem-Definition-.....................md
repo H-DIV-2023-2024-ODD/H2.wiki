@@ -1,0 +1,68 @@
+## Need Statement:
+A painting contractor needs a device which will help the manual painter to paint the walls of tall buildings to avoid the risk of accidental death.
+
+### Question and Answer:
+|Si.No|Questions|Answer|Objective/Function/Constraint/
+|----|----|----|----|
+|1|Should the machine be user friendly?|Yes|Objective|
+|2|What should be the weight of the machine?|Less than 4 kgs|Constraint|
+|3|Should there be monitoring or not?|yes|Objective|
+|4|How much area should be covered while painting?|10feet|Constraint|
+|5|Machine should be portable or fixed|portable |objective|
+|6|Do you want it to use at night too?|yes|Function|
+|7|How to mix the paint automatically or manually?|both|function|
+|8|what should be the productivity of machine|4hrs|constraint|
+|9|Should the machine be eco friendly?|yes|objective|
+|10|What should be the width of the machine?|2feet|Constraitnt|
+|11|What kind of walls shoould it paint?|Smooth|Objective|
+|12|What others features should it have?|The machines handle should be stretchable should indicate after painting a definite area.|Function|
+|13|Should the machine be automatic or manual?|Semi Automatic|Objective|
+|14|What should be the budget?|Rs4000|Constraint|
+
+## Basic Surveys and Requirements:
+|Si. No.|Observation from surveys|Requirements|
+|----|----|----|
+|1|Productivity|The machine should work for atleast 4hrs|
+|2|Weight of machine|Machine weight should not be more than 4kgs |
+|3|Cost |minimum budget|
+|4|light|must have led light|
+|5|material| light weighted and eco friendly|
+|6|mixing|it should have blades at the base to mix the colour|
+
+## Identifying clients objectives
+|Si.No.|Objectives|
+|----|----|
+|1|Machine should be semi autimatic|
+|2|Machine should be eco friendly|
+|3|Machines work should be monitored|
+|4|Machine should paint all kinds of walls|
+|5|Machine should be user friendly|
+|6|Machine should be portable|
+ 
+## Problem Definition version 1.1:
+Design a semi automatic painting machine, which can paint all kinds of wall, whose work can be monitored on a screen,it should be portable and user friendly.
+
+## Identify constraints:
+|Si.No.|Constraints|
+|----|----|
+|1|Machine should be light weighted.|
+|2|Machine should paint atleast for 4 hrs continuously.|
+|3|Machine should cover an area of 10 feet.|
+|4|Machine brush or roller should have a width of 2 feet.|
+|5|Machines handles should be stretchable according to the labour need.|
+|6|It must be made of non toxic material.|
+|7|Machines budget should be within Rs4000.|
+## Problem Definition version 1.2:
+Design a semi automatic painting machine, which can paint all kinds of wall, whose work can be monitored on a screen,it should be portable and user friendly.Machine should be light weighted, should paint for 4hrs continuosly,should paint an area of 10 feet, brush aur roller should be of 2 feet, machine's handle should be stretchable, must be made of non toxic material and machines cost should not be more than Rs4000.
+
+
+## Establish Functions
+|Si.No.|Functions|
+|....|....|
+|1|Mix the paint|
+|2|Should light up in dark areas or at night|
+|3|paint a definite area |
+|4|should indicate after a definite time|
+
+## Problem Definition version 1.3:
+Design a semi automatic painting machine, which can paint all kinds of wall, whose work can be monitored on a screen,it should be portable and user friendly.Machine should be light weighted, should paint for 4hrs continuosly,should paint an area of 10 feet, brush aur roller should be of 2 feet, machine's handle should be stretchable, must be made of non toxic material and machines cost should not be more than Rs4000.Machine should mix the paint and should provide light up in night and should indicate after painting a definite area for definite time.
