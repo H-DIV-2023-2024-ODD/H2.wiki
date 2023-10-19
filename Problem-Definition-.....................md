@@ -60,9 +60,10 @@ Design a semi automatic painting machine, which can paint all kinds of wall, who
 |Si.No.|Functions|
 |----|----|
 |1|Mix the paint|
-|2|Should light up in dark areas or at night|
-|3|paint a definite area |
-|4|should indicate after a definite time|
+|2|Sense the wall|
+|3|Should light up in dark areas or at night|
+|4|paint a definite area |
+|5|should indicate after a definite time|
 
 ## Problem Definition version 1.3:
 Design a semi automatic painting machine, which can paint all kinds of wall, whose work can be monitored on a screen,it should be portable and user friendly.Machine should be light weighted, should paint for 4hrs continuosly,should paint an area of 10 feet, brush aur roller should be of 2 feet, machine's handle should be stretchable, must be made of non toxic material and machines cost should not be more than Rs4000.Machine should mix the paint and should provide light up in night and should indicate after painting a definite area for definite time.
