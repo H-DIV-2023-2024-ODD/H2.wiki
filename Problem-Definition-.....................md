@@ -174,6 +174,38 @@ Design a semi automatic painting machine, which can paint all kinds of wall, who
 ||Cost| 9 | Cost is high as many standard parts are used|
 ||Safety|-6| As no safety measures are present|
 
+# Sub- Function interaction details
+
+Subsystem list
+|Si. No.| Subsystem|
+|----|----|
+|1|Paint Handling Unit|
+|2|Painting Wall Unit|
+|3|Paint Finishing Unit |
+
+
+
+|Paint handling Unit| Painting Wall unit| Paint Finishing Unit|
+|----|----|----|
+|Spatial| Yes||
+|Data| Yes||
+|Material| Yes||
+
+
+|Painting Wall unit| Paint handling Unit | Paint Finishing Unit|
+|----|----|----|
+|Spatial| ||
+|Data| Yes| Yes|
+|Material| | Yes|
+
+| Paint Finishing Unit |Paint handling Unit| Painting Wall unit |
+|----|----|----|
+|Spatial| |Yes|
+|Data| | |
+|Material |||
+
+
+
 
 
 
