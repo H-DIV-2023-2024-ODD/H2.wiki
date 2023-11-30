@@ -127,5 +127,6 @@ Design a semi automatic painting machine, which can paint all kinds of wall, who
 | Sairaj ||
 |Rakshita ||
 |Anurag|
-![WhatsApp Image 2023-11-30 at 11 03 29_6a27bcc7](https://github.com/H-DIV-2023-2024-ODD/H2/assets/146110154/4a9463b2-255b-4357-9de6-4d870e99870b)
+![WhatsApp_Image_2023-11-30_at_11 03 29_6a27bcc7_200x166_10](https://github.com/H-DIV-2023-2024-ODD/H2/assets/146110154/45454602-84d4-42af-9201-7325a98bc5f5)
+
 |
