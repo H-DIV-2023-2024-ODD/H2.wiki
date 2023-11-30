@@ -139,6 +139,43 @@ Design a semi automatic painting machine, which can paint all kinds of wall, who
 |Use Of standard Parts| 8| -| |DATUM| -| ++|
 |Maintenance|6| +| DATUM| + |++|
 |Cost| 9| ++| DATUM|++|+|
+|Power Consumption|4|-|DATUM|+|0|
 |Score(+)|| 40|| 36 |43|
 |Score(-)|| 18|| 14| 8|
 |Total||22|| 22|35|
+
+
+# Justification  For Scores Given
+
+|Design No.| Objectives| Scores Allocated| Justification for the Scores given|
+|----|----|----|----|
+|1|Power Consumption| -4|Much Of electrically Consumed|
+|| Ease Of use| 16 | Because Nozzle used for painting|
+||Portability|0| Same as the Datum|
+||Maintenance|6|Its bit difficult to maintain because of its design|
+||Cost|18| As many standard parts are used|
+||Safety|-6| As no safety measures are present|
+|2|Power Consumption| DATUM ||
+||Ease Of Use| DATUM ||
+||Portability| DATUM ||
+||Maintenance| DATUM ||
+||Cost| DATUM ||
+||Safety|-6| As no safety measures are present|
+|3|Power Consumption| 4 |It consumes Electricity|
+||Ease Of Use| 8| As spray gun is used for painting|
+||Portability| 0 | Same as the datum|
+||Maintenance| 6 | It causes wear and tear as many standard parts are not used|
+||Cost| DATUM |18|As many  standard parts are not used|
+||Safety|-6| As no safety measures are present|
+|4|Power Consumption| 0  | Same as Datum|
+||Ease Of Use| -8 | Because of its heavyweight|
+||Portability|  0| Same as Datum|
+||Maintenance| 18 | As many standard parts are used it causes less wear and tear|
+||Cost| 9 | Cost is high as many standard parts are used|
+||Safety|-6| As no safety measures are present|
+
+
+
+
+
+
