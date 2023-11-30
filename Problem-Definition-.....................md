@@ -124,11 +124,22 @@ Design a semi automatic painting machine, which can paint all kinds of wall, who
 |Designer Name | Design|
 |----|----|
 |Rashmi||
-| Sairaj |
-![WhatsApp_Image_2023-11-30_at_11 03 29_6a27bcc7_200x166_10](https://github.com/H-DIV-2023-2024-ODD/H2/assets/146110154/22e90298-e947-4dbe-b276-82727b36ee43)
-|
-|Rakshita ||
-|Anurag|
-![WhatsApp_Image_2023-11-30_at_11 03 29_6a27bcc7_200x166_10](https://github.com/H-DIV-2023-2024-ODD/H2/assets/146110154/45454602-84d4-42af-9201-7325a98bc5f5)
+| Sairaj ||
 
-|
+|Rakshita ||
+|Anurag||
+
+
+# Pugh Chart 
+
+|Design Objectives| Weight| Design1| Design2| Design 3| Design 4|
+|----|----|----|----|----|----|
+|Safety|6| -| DATUM| - | +|
+|Ease Of Use| 8| ++| DATUM| + | -|
+|Portability| 7| 0| DATUM| 0| 0|
+|Use Of standard Parts| 8| -| |DATUM| -| ++|
+|Maintenance|6| +| DATUM| + |++|
+|Cost| 9| ++| DATUM|++|+|
+|Score(+)|| 40|| 36 |43|
+|Score(-)|| 18|| 14| 8|
+|Total||22|| 22|35|
