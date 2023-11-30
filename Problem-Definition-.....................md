@@ -1,4 +1,4 @@
-## Need Statement:
+# ## Need Statement:
 A painting contractor needs a device which will help the manual painter to paint the walls of tall buildings to avoid the risk of accidental death.
 
 ### Question and Answer:
@@ -88,9 +88,24 @@ Design a semi automatic painting machine, which can paint all kinds of wall, who
 ||Indicate Completion|
 
 
+# Morphological chart
 
+|Si. No.| Sub- functions| Means 1|Means 2|Means 3|
+|----|----|----|----|----|
+|1|Store The Paint| Cuboidal| Cylindrical| Circular flask|
+|2|Cleaning or Drying| Fan| Blower| Brush|
+|3|aterials used for Painting| Brush| Spray| Roller |
+|4| Mix the Color| Spinner |Blades |Manual Labor|
+|5|Sensors |Laser |Ultrasonic| Infrared|
 
-
-
-
+# Functional Tree
+ 
+|Paint Handling Unit| Painting Wall Unit| Paint Finishing Unit|
+|----|----|----|
+|Store The Paint| Painting Roller or brush should sense the wall| Blower or fan to dry the wall|
+|Mix The Paint| Machine Should Sense The Wall | Self clean Brush or roller|
+|Transfer the Paint towards Wall or brush| Light up Painting area| Indicate|
+|| Blower to clean the wall| |
+||Start Painting||
+ 
 
