@@ -73,6 +73,7 @@ Design a semi automatic painting machine, which can paint all kinds of wall, who
 
 |Functions from user Perspective| Functions from designer perspective|
 |----|----|
+|
 
 
 
