@@ -53,10 +53,18 @@
 
 |Designer Name | Design|
 |----|----|
-|Rashmi||
-| Sairaj ||
-|Rakshita ||
-|Anurag||
+|Rashmi|
+![WhatsApp Image 2023-11-30 at 11 03 28_0787c4fb](https://github.com/H-DIV-2023-2024-ODD/H2/assets/146110154/19055db5-ece4-4b39-9533-cbf36df30c64)
+|
+| Sairaj |
+![WhatsApp Image 2023-11-30 at 11 03 28_4d22b923](https://github.com/H-DIV-2023-2024-ODD/H2/assets/146110154/02b29434-00ff-4e43-897f-a710cf39ae70)
+|
+|Rakshita |
+![WhatsApp Image 2023-11-30 at 11 03 29_1f94c301](https://github.com/H-DIV-2023-2024-ODD/H2/assets/146110154/7d2b72b7-939d-4165-9ed5-4fcf764b431b)
+|
+|Anurag|
+![WhatsApp Image 2023-11-30 at 11 03 29_6a27bcc7](https://github.com/H-DIV-2023-2024-ODD/H2/assets/146110154/08ca490b-f076-4c80-9124-4bc321b5cbae)
+|
 
 
 # Pugh Chart 
