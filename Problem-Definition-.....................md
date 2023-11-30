@@ -125,7 +125,6 @@ Design a semi automatic painting machine, which can paint all kinds of wall, who
 |----|----|
 |Rashmi||
 | Sairaj ||
-
 |Rakshita ||
 |Anurag||
 
