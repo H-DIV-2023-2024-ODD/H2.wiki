@@ -73,7 +73,19 @@ Design a semi automatic painting machine, which can paint all kinds of wall, who
 
 |Functions from user Perspective| Functions from designer perspective|
 |----|----|
-|
+|User friendly| Store the paint|
+|Safety Measures| Mix the paint and customize|
+||Sense the wall|
+||Error detection and correction|
+||Clean the wall|
+||Light Up the Painting area|
+||Transfer the paint on the wall|
+||Adjustable painting speed|
+||Paint the wall|
+||Safety measures and maintenance|
+||Real Time monitoring|
+||Dry the Wall|
+||Indicate Completion|
 
 
 
