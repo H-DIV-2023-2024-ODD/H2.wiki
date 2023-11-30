@@ -1,4 +1,4 @@
-# ## Need Statement:
+# # ## Need Statement:
 A painting contractor needs a device which will help the manual painter to paint the walls of tall buildings to avoid the risk of accidental death.
 
 ### Question and Answer:
@@ -108,4 +108,24 @@ Design a semi automatic painting machine, which can paint all kinds of wall, who
 || Blower to clean the wall| |
 ||Start Painting||
  
+# Selection of Means for each concepts
+|Sub functions| Concept 1| Concept2 | Concept3| Concept4|
+|----|----|----|----|----|
+|Store the paint| Cylindrical | Cuboidal | Circular Flask |Conical|
+|Cleaning/ Drying| High Speed blower| Manual | Centrifugal Blower| Fan|
+|Materials used for painting| Nozzle | Spray | Brush | Roller|
+|Sensors| Infrared | Ultrasonic | Photoelectric| Lider|
+|Mix the Color | Blades | Spinner| Manual Labor | Impeller |
 
+
+
+#  Concept Designs
+
+|Designer Name | Design|
+|----|----|
+|Rashmi||
+| Sairaj ||
+|Rakshita ||
+|Anurag|
+![WhatsApp Image 2023-11-30 at 11 03 29_6a27bcc7](https://github.com/H-DIV-2023-2024-ODD/H2/assets/146110154/4a9463b2-255b-4357-9de6-4d870e99870b)
+|
