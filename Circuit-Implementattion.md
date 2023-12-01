@@ -1,1 +1,2 @@
-![WhatsApp Image 2023-11-30 at 23 58 53_fc64821f](https://github.com/H-DIV-2023-2024-ODD/H2/assets/146110154/aa5ba0f4-c6dc-4f90-b27b-b092ea46816f)
+
+![Screenshot (7)](https://github.com/H-DIV-2023-2024-ODD/H2/assets/146110154/d42e9977-2e80-421b-9033-96de7de77e46)
