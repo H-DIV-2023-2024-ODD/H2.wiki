@@ -1,8 +1,7 @@
 # Introduction To Teammates
  
-Name-Anurag Mishra
 
-Group No- 02
+
 
 Mentor Name-Prof. N. L. Pattar
 
